@@ -158,7 +158,7 @@ class EclipseServiceProvider extends PackageServiceProvider
             ReverbCheck::new(),
             RedisCheck::new(),
             ScheduleCheck::new()->heartbeatMaxAgeInMinutes(2),
-            SecurityAdvisoriesCheck::new(),
+            SecurityAdvisoriesCheck::new()->daily(),
         ]);
 
         // Set Livewire's update route with admin path
